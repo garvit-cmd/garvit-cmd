@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Garvit 👋
 
-<!--
-**garvit-cmd/garvit-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a cybersecurity student interested in understanding how systems, networks, and security work.
 
-Here are some ideas to get you started:
+### What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Network Security
+- Cybersecurity Fundamentals
+- Ethical Hacking
+- Linux
+- Python
+- Security Risk Management
+
+### What I'm working on
+
+I'm building my skills through hands-on labs, security exercises, certifications, and personal projects.
+
+I use GitHub to document what I learn, experiment with different technologies, and gradually build practical cybersecurity projects.
+
+### Connect with me
+
+- LinkedIn: [Garvit Khandelwal](https://www.linkedin.com/in/garvit-khandelwal-a0a48642b/)
